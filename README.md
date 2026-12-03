@@ -1,2 +1,3 @@
 # structbio-website
-structbio lab: public website and open-science code
+
+Open-science style public repository used to demonstrate Dependabot, code scanning and secret scanning.
